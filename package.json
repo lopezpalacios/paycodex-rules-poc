@@ -34,7 +34,7 @@
     "ui:build": "vite build ui"
   },
   "dependencies": {
-    "ethers": "^6.11.1",
+    "ethers": "^6.17.0",
     "express": "^5.2.1"
   },
   "devDependencies": {
